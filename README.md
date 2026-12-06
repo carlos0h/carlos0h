@@ -19,7 +19,7 @@
 
 <h3 align="left">👩‍💻</h3>
 
-<p align="left">Olá, sou Carlos Henrique<br><br>- 🪨 19 anos<br>- 📖 Estudante de ADS no IFBA<br>- 🌴 Irecê-BA<br>- 🔭 Trabalhando com distribuição de Energia<br>- 📚 Aprendendo front end</p>
+<p align="left">Olá, sou Carlos Henrique<br><br>- 🪨 20 anos<br>- 📖 Estudante de ADS no IFBA<br>- 🌴 Irecê-BA<br>- 🔭 Trabalhando com distribuição de Energia<br>- 📚 Aprendendo cada vez mais</p>
 
 <h3 align="left">🛠 Language and tools</h3>
 
